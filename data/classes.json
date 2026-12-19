@@ -1,0 +1,8 @@
+[
+  {"id": "c1", "name": "Morning Fundamentals", "startsAt": "08:00", "instructor": "Pedro Silva", "capacity": 20},
+  {"id": "c2", "name": "Kids BJJ", "startsAt": "18:00", "instructor": "Ana Torres", "capacity": 18},
+  {"id": "c3", "name": "BJJ Fundamentals", "startsAt": "19:00", "instructor": "Pedro Silva", "capacity": 20},
+  {"id": "c4", "name": "Advanced No-Gi", "startsAt": "19:00", "instructor": "Marcus Lima", "capacity": 24},
+  {"id": "c5", "name": "Open Mat", "startsAt": "19:15", "instructor": null, "capacity": 40},
+  {"id": "c6", "name": "Competition Training", "startsAt": "20:30", "instructor": "Ana Torres", "capacity": 24}
+]
